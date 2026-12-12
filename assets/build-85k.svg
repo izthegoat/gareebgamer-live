@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Rooftop skyline with lit windows">
+  <defs>
+    <linearGradient id="sky-85" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f262e"/>
+      <stop offset="0.52" stop-color="#12181f"/>
+      <stop offset="1" stop-color="#05080b"/>
+    </linearGradient>
+    <radialGradient id="glow-85" cx="0.5" cy="0.36" r="0.68">
+      <stop offset="0" stop-color="#f5e293" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#f5e293" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="240" fill="url(#sky-85)"/>
+  <rect width="640" height="240" fill="url(#glow-85)"/>
+  <g fill="#0b1015">
+    <rect x="0" y="158" width="80" height="82"/>
+    <rect x="70" y="110" width="58" height="130"/>
+    <rect x="120" y="150" width="96" height="90"/>
+    <rect x="208" y="76" width="50" height="164"/>
+    <rect x="252" y="128" width="92" height="112"/>
+    <rect x="336" y="88" width="58" height="152"/>
+    <rect x="386" y="118" width="74" height="122"/>
+    <rect x="452" y="64" width="62" height="176"/>
+    <rect x="506" y="132" width="78" height="108"/>
+    <rect x="576" y="96" width="64" height="144"/>
+    <rect x="220" y="60" width="26" height="16"/>
+    <rect x="466" y="48" width="34" height="16"/>
+    <rect x="92" y="96" width="16" height="14"/>
+    <rect x="520" y="116" width="24" height="16"/>
+  </g>
+  <g fill="#f5e293">
+    <rect x="82" y="124" width="5" height="7" opacity="0.8"/>
+    <rect x="94" y="124" width="5" height="7" opacity="0.45"/>
+    <rect x="82" y="142" width="5" height="7" opacity="0.4"/>
+    <rect x="132" y="164" width="5" height="7" opacity="0.65"/>
+    <rect x="148" y="164" width="5" height="7" opacity="0.35"/>
+    <rect x="176" y="180" width="5" height="7" opacity="0.5"/>
+    <rect x="220" y="90" width="5" height="7" opacity="0.9"/>
+    <rect x="232" y="90" width="5" height="7" opacity="0.5"/>
+    <rect x="220" y="108" width="5" height="7" opacity="0.45"/>
+    <rect x="264" y="142" width="5" height="7" opacity="0.6"/>
+    <rect x="280" y="142" width="5" height="7" opacity="0.35"/>
+    <rect x="306" y="158" width="5" height="7" opacity="0.5"/>
+    <rect x="348" y="102" width="5" height="7" opacity="0.85"/>
+    <rect x="360" y="102" width="5" height="7" opacity="0.45"/>
+    <rect x="348" y="120" width="5" height="7" opacity="0.4"/>
+    <rect x="398" y="132" width="5" height="7" opacity="0.65"/>
+    <rect x="414" y="132" width="5" height="7" opacity="0.3"/>
+    <rect x="434" y="148" width="5" height="7" opacity="0.5"/>
+    <rect x="464" y="78" width="5" height="7" opacity="0.9"/>
+    <rect x="476" y="78" width="5" height="7" opacity="0.5"/>
+    <rect x="464" y="96" width="5" height="7" opacity="0.45"/>
+    <rect x="518" y="146" width="5" height="7" opacity="0.6"/>
+    <rect x="536" y="146" width="5" height="7" opacity="0.35"/>
+    <rect x="588" y="110" width="5" height="7" opacity="0.75"/>
+    <rect x="602" y="110" width="5" height="7" opacity="0.4"/>
+    <rect x="588" y="128" width="5" height="7" opacity="0.35"/>
+  </g>
+  <g stroke="#46525c" stroke-width="1" fill="none" opacity="0.36">
+    <path d="M0 68C140 84 300 90 460 78C540 72 594 68 640 66"/>
+    <path d="M0 82C170 106 350 106 640 80" opacity="0.5"/>
+    <path d="M74 68L74 92"/>
+    <path d="M346 76L346 88"/>
+    <path d="M484 62L484 78"/>
+  </g>
+</svg>

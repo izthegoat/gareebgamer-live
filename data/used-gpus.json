@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2026-11-28",
+  "currency": "INR",
+  "note": "Bands are what a working card with a real warranty story should cost in Indian used marketplaces (OLX, FB Marketplace, local shops). Walk-away price is the number where you stop negotiating, not a target.",
+  "inspection": {
+    "title": "5-Minute Used GPU Inspection",
+    "safetyNote": "Meet in a public place, in daylight, with a friend. Never pay a token amount before you see the card running. Bring a laptop or ask for a live video call if the seller is shipping.",
+    "steps": [
+      {
+        "id": "gpuz",
+        "title": "GPU-Z BIOS check",
+        "minutes": 2,
+        "detail": "Open GPU-Z on the seller's PC. Read the exact GPU name, subvendor, BIOS version and release date. A '3060 Ti' that reports as a 3060, or a BIOS date newer than the card's launch, means it was re-flashed (mining BIOS).",
+        "pass": "GPU-Z name matches the listing and the BIOS date matches the factory release."
+      },
+      {
+        "id": "furmark",
+        "title": "10-minute FurMark hotspot check",
+        "minutes": 10,
+        "detail": "Run FurMark (1080p, no AA) for 10 minutes. Watch GPU temperature, hotspot temperature and clocks. Look for artifacts, flickering, or the clock dropping to base speed immediately.",
+        "pass": "Core under 80°C, hotspot under 95°C, no artifacts, clocks stay stable."
+      },
+      {
+        "id": "fans",
+        "title": "Fan rattle & bearing check",
+        "minutes": 1,
+        "detail": "Set the fan to 100% and listen. Spin each fan by hand while the PC is off. Grinding, ticking or wobble means a bearing is gone. Replacement fan assemblies cost ₹800–₹1,500 if you can find them.",
+        "pass": "Smooth airflow, no grinding, no wobble on any fan."
+      },
+      {
+        "id": "physical",
+        "title": "Seal, PCB & corrosion check",
+        "minutes": 1,
+        "detail": "Look at the PCB for yellow/brown heat stains, bulging capacitors, rust on the bracket and screws, missing thermal pads, and a peeled or re-stuck warranty sticker. Ask why the card was opened.",
+        "pass": "No corrosion, no heat discoloration, warranty sticker intact."
+      },
+      {
+        "id": "serial",
+        "title": "Serial number & warranty check",
+        "minutes": 1,
+        "detail": "Match the serial on the card, the box and the invoice. Then check the brand's RMA portal (ASUS, MSI, Gigabyte, Zotac all have online warranty lookup). A July 2021 card has almost no warranty left in 2026.",
+        "pass": "Serial matches the invoice and at least 3 months of warranty remains."
+      }
+    ]
+  },
+  "gpus": [
+    {
+      "id": "gtx-1660-super",
+      "name": "GTX 1660 Super",
+      "vramGb": 6,
+      "safeLow": 7500,
+      "safeHigh": 9500,
+      "walkAway": 10500,
+      "miningRisk": "Medium",
+      "vramNote": "6GB is the hard ceiling. Fine for esports and 2020 AAA, tight in 2026.",
+      "target1080p": "1080p High in esports, Medium in older AAA",
+      "notes": "The safest first used GPU. 125W, no external power anxiety, drivers still supported.",
+      "redFlags": [
+        "Above ₹10,500 you are paying for nostalgia",
+        "Fans that were replaced with cheap AliExpress units",
+        "No box and no invoice at a premium price"
+      ]
+    },
+    {
+      "id": "rx-6600",
+      "name": "RX 6600",
+      "vramGb": 8,
+      "safeLow": 10000,
+      "safeHigh": 12500,
+      "walkAway": 13500,
+      "miningRisk": "Low",
+      "vramNote": "8GB, 128-bit bus. Excellent for 1080p, weak at 1440p.",
+      "target1080p": "1080p High 60+, 1440p Medium in esports",
+      "notes": "The default used GPU at this price: efficient, cheap, low mining exposure.",
+      "redFlags": [
+        "Cards sold as 'new' in a sealed box at ₹9,000",
+        "Any card that cannot hold 60 fps in FurMark without crashing",
+        "Sellers who refuse a GPU-Z screenshot"
+      ]
+    },
+    {
+      "id": "rtx-2060-super",
+      "name": "RTX 2060 Super",
+      "vramGb": 8,
+      "safeLow": 10500,
+      "safeHigh": 13000,
+      "walkAway": 14000,
+      "miningRisk": "Medium",
+      "vramNote": "8GB, good for 1080p, but the 2060S was a mining workhorse in 2021.",
+      "target1080p": "1080p High 60, DLSS helps",
+      "notes": "Only worth it under ₹12K. At ₹13K+ an RX 6600 is faster and newer.",
+      "redFlags": [
+        "Coil whine at load (common, but use it to negotiate)",
+        "A '2060 Super' with 6GB reported in GPU-Z — that is a 2060",
+        "No original invoice for a card still in warranty"
+      ]
+    },
+    {
+      "id": "rtx-3060-12gb",
+      "name": "RTX 3060 12GB",
+      "vramGb": 12,
+      "safeLow": 15000,
+      "safeHigh": 18000,
+      "walkAway": 19500,
+      "miningRisk": "Medium",
+      "vramNote": "12GB is genuinely useful for texture-heavy mods and Blender.",
+      "target1080p": "1080p Ultra 60, 1440p Medium with DLSS",
+      "notes": "The most-mined card in India. The 12GB LHR version is the one you want.",
+      "redFlags": [
+        "'Never mined' claims with a 2021 purchase date",
+        "A card that idles at 60°C — dried thermal paste or worse",
+        "BIOS reflash with a higher power limit than stock"
+      ]
+    },
+    {
+      "id": "rtx-3060-ti",
+      "name": "RTX 3060 Ti",
+      "vramGb": 8,
+      "safeLow": 17000,
+      "safeHigh": 20500,
+      "walkAway": 22000,
+      "miningRisk": "High",
+      "vramNote": "8GB is the bottleneck at 1440p, not the chip.",
+      "target1080p": "1080p Ultra 100+, 1440p High with DLSS",
+      "notes": "Fast, but 2021 mining farm survivors are everywhere. Test hard or walk away.",
+      "redFlags": [
+        "Missing backplate screws or a bent bracket",
+        "Hotspot temps above 100°C under FurMark",
+        "Seller refuses a 10-minute stress test — walk immediately"
+      ]
+    },
+    {
+      "id": "rx-6700-xt",
+      "name": "RX 6700 XT",
+      "vramGb": 12,
+      "safeLow": 18000,
+      "safeHigh": 22000,
+      "walkAway": 24000,
+      "miningRisk": "High",
+      "vramNote": "12GB + 192-bit bus. Genuinely good at 1440p.",
+      "target1080p": "1440p High 60+",
+      "notes": "A used 1440p option. Needs a 650W PSU and a bigger case.",
+      "redFlags": [
+        "Cards that were clearly in a mining rig (multiple identical listings)",
+        "Fan bearings that grind — replacement fans are rare for Nitro+",
+        "No 8+6 pin cables included, and you have a 550W PSU"
+      ]
+    },
+    {
+      "id": "gtx-1650",
+      "name": "GTX 1650",
+      "vramGb": 4,
+      "safeLow": 6000,
+      "safeHigh": 7500,
+      "walkAway": 8500,
+      "miningRisk": "Low",
+      "vramNote": "4GB. This is a 'make it boot' card, not a gaming card in 2026.",
+      "target1080p": "1080p Low in esports, 720p in AAA",
+      "notes": "Only for a 300W office PSU with no PCIe power connector.",
+      "redFlags": [
+        "Any price above ₹8,000 — a used 1660 Super is better for ₹1,000 more",
+        "The GDDR6 vs GDDR5 variant confusion (GDDR6 is faster)",
+        "Cards with a single fan that runs at 100% constantly"
+      ]
+    },
+    {
+      "id": "rx-580",
+      "name": "RX 580 8GB",
+      "vramGb": 8,
+      "safeLow": 4000,
+      "safeHigh": 5500,
+      "walkAway": 6500,
+      "miningRisk": "High",
+      "vramNote": "8GB, but a 2017 card with a 185W TDP and ancient drivers.",
+      "target1080p": "1080p Low 60 in esports",
+      "notes": "The classic cheap 8GB trap. Every unit has mined. Buy only with a live test.",
+      "redFlags": [
+        "Sold as '8GB gaming card' with no model number",
+        "Artifacts on screen at idle — VRAM is dying",
+        "Above ₹6,000 in 2026"
+      ]
+    }
+  ]
+}

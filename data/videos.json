@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2026-12-05",
+  "channelUrl": "https://www.youtube.com",
+  "note": "Set youtubeId to the real video ID (the part after v=) and the card will show the real YouTube thumbnail. Leave it null and the card uses the locally generated art and links to `url`.",
+  "pillars": [
+    {
+      "id": "prebuilt-roasts",
+      "title": "Prebuilt Roasts",
+      "blurb": "₹45K prebuilts with a 2015 GPU. I read the spec sheet so you do not have to.",
+      "stat": "Spec-sheet checks",
+      "count": 12
+    },
+    {
+      "id": "potato-benchmarks",
+      "title": "Potato-PC Benchmarks",
+      "blurb": "Frame rates on 8GB RAM, SATA SSDs and CPUs older than the games.",
+      "stat": "No sponsored numbers",
+      "count": 26
+    },
+    {
+      "id": "used-market-hunts",
+      "title": "Used Market Hunts",
+      "blurb": "OLX and Marketplace listings, checked against sold prices.",
+      "stat": "Street price checks",
+      "count": 18
+    }
+  ],
+  "videos": [
+    {
+      "id": "v-prebuilt-vs-selfbuild",
+      "title": "₹45,000 Prebuilt vs ₹45,000 Self-Build",
+      "type": "Long-form",
+      "pillarId": "prebuilt-roasts",
+      "duration": "14:22",
+      "publishedAt": "2026-11-18",
+      "youtubeId": null,
+      "url": "https://www.youtube.com",
+      "blurb": "Same money, two boxes. One has a 450W PSU and a GPU that is not in any database.",
+      "featured": true
+    },
+    {
+      "id": "v-1660s-2026",
+      "title": "GTX 1660 Super in 2026: Still Worth ₹8,000?",
+      "type": "Long-form",
+      "pillarId": "potato-benchmarks",
+      "duration": "11:07",
+      "publishedAt": "2026-11-09",
+      "youtubeId": null,
+      "url": "https://www.youtube.com",
+      "blurb": "Eight games, one 2019 card, no upscaling.",
+      "featured": true
+    },
+    {
+      "id": "v-olx-rx6600",
+      "title": "I Bought a ₹12,000 RX 6600 From OLX",
+      "type": "Long-form",
+      "pillarId": "used-market-hunts",
+      "duration": "16:40",
+      "publishedAt": "2026-10-27",
+      "youtubeId": null,
+      "url": "https://www.youtube.com",
+      "blurb": "The seller said it was never mined. GPU-Z, FurMark and a screwdriver disagreed.",
+      "featured": true
+    },
+    {
+      "id": "v-25k-apu",
+      "title": "₹25K APU Build: 1080p60 Without a GPU",
+      "type": "Long-form",
+      "pillarId": "potato-benchmarks",
+      "duration": "12:18",
+      "publishedAt": "2026-10-12",
+      "youtubeId": null,
+      "url": "https://www.youtube.com",
+      "blurb": "A 5600G, two sticks of RAM, and what a gaming PC means on a student budget.",
+      "featured": false
+    },
+    {
+      "id": "v-red-flags",
+      "title": "This 'Gaming PC' Listing Has 3 Red Flags",
+      "type": "Short",
+      "pillarId": "prebuilt-roasts",
+      "duration": "0:58",
+      "publishedAt": "2026-11-22",
+      "youtubeId": null,
+      "url": "https://www.youtube.com",
+      "blurb": "The photo shows a 750W PSU. The label says 450W and no 80+ badge.",
+      "featured": false
+    },
+    {
+      "id": "v-psu-tier",
+      "title": "PSU Tier List for Broke Gamers",
+      "type": "Long-form",
+      "pillarId": "potato-benchmarks",
+      "duration": "09:45",
+      "publishedAt": "2026-09-30",
+      "youtubeId": null,
+      "url": "https://www.youtube.com",
+      "blurb": "Which ₹3,000 PSU will not take the motherboard with it.",
+      "featured": false
+    },
+    {
+      "id": "v-5-store-check",
+      "title": "Don't Pay Scalper Tax: 5-Store Price Check",
+      "type": "Short",
+      "pillarId": "used-market-hunts",
+      "duration": "0:45",
+      "publishedAt": "2026-11-25",
+      "youtubeId": null,
+      "url": "https://www.youtube.com",
+      "blurb": "The same RX 6600 at five stores, one ₹2,500 difference after checkout fees.",
+      "featured": false
+    }
+  ]
+}

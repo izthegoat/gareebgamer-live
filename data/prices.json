@@ -1,0 +1,1035 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2026-11-28",
+  "currency": "INR",
+  "ratingRules": {
+    "fairDealMaxDeltaPct": -3,
+    "scalperTaxMinDeltaPct": 6,
+    "note": "Delta is measured against referencePrice (the fair Indian street price), after the currently selected fee mode. Change these two numbers to make the site stricter or softer."
+  },
+  "stores": [
+    {
+      "id": "mdcomputers",
+      "name": "MDComputers",
+      "shortName": "MD",
+      "site": "https://mdcomputers.in",
+      "searchUrl": "https://mdcomputers.in/index.php?route=product/search&search={q}",
+      "paymentFeePct": 2,
+      "paymentFeeLabel": "2% card/netbanking gateway",
+      "shippingFee": 99,
+      "freeShippingAbove": 20000,
+      "notes": "Kolkata. Reliable, slightly slower dispatch in sale weeks."
+    },
+    {
+      "id": "vedant",
+      "name": "Vedant Computers",
+      "shortName": "Vedant",
+      "site": "https://www.vedantcomputers.com",
+      "searchUrl": "https://www.vedantcomputers.com/index.php?route=product/search&search={q}",
+      "paymentFeePct": 1.8,
+      "paymentFeeLabel": "1.8% gateway",
+      "shippingFee": 150,
+      "freeShippingAbove": 25000,
+      "notes": "Kolkata. Best packaging in the business, free shipping threshold is high."
+    },
+    {
+      "id": "primeabgb",
+      "name": "PrimeABGB",
+      "shortName": "Prime",
+      "site": "https://www.primeabgb.com",
+      "searchUrl": "https://www.primeabgb.com/?s={q}&post_type=product",
+      "paymentFeePct": 2.5,
+      "paymentFeeLabel": "2.5% gateway",
+      "shippingFee": 120,
+      "freeShippingAbove": 15000,
+      "notes": "Mumbai. Older catalogue, occasionally the only place with stock."
+    },
+    {
+      "id": "elitehubs",
+      "name": "EliteHubs",
+      "shortName": "Elite",
+      "site": "https://elitehubs.com",
+      "searchUrl": "https://elitehubs.com/search?q={q}",
+      "paymentFeePct": 2,
+      "paymentFeeLabel": "2% gateway",
+      "shippingFee": 99,
+      "freeShippingAbove": 9999,
+      "notes": "Mumbai. Aggressive GPU pricing, low free-shipping threshold."
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon IN",
+      "shortName": "Amazon",
+      "site": "https://www.amazon.in",
+      "searchUrl": "https://www.amazon.in/s?k={q}",
+      "paymentFeePct": 0,
+      "paymentFeeLabel": "no extra fee with Prime",
+      "shippingFee": 0,
+      "freeShippingAbove": 0,
+      "notes": "Convenient and returns-friendly, but often ₹1,500–₹6,000 above street price."
+    }
+  ],
+  "items": [
+    {
+      "id": "price-5600",
+      "brand": "AMD",
+      "name": "Ryzen 5 5600",
+      "category": "cpu",
+      "referencePrice": 8300,
+      "note": "The ₹8K question. If it is above ₹9,000, wait a week.",
+      "offers": [
+        {
+          "storeId": "mdcomputers",
+          "store": "MDComputers",
+          "url": "",
+          "price": 8490,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "vedant",
+          "store": "Vedant Computers",
+          "url": "",
+          "price": 8250,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "primeabgb",
+          "store": "PrimeABGB",
+          "url": "",
+          "price": 8590,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "elitehubs",
+          "store": "EliteHubs",
+          "url": "",
+          "price": 7599,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "amazon",
+          "store": "Amazon IN",
+          "url": "",
+          "price": 8990,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "price-7600",
+      "brand": "AMD",
+      "name": "Ryzen 5 7600",
+      "category": "cpu",
+      "referencePrice": 15800,
+      "note": "AM5 entry tax. Comes with a cooler, so ignore 'tray' pricing.",
+      "offers": [
+        {
+          "storeId": "mdcomputers",
+          "store": "MDComputers",
+          "url": "",
+          "price": 15990,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "vedant",
+          "store": "Vedant Computers",
+          "url": "",
+          "price": 15650,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "primeabgb",
+          "store": "PrimeABGB",
+          "url": "",
+          "price": 16200,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "elitehubs",
+          "store": "EliteHubs",
+          "url": "",
+          "price": 15199,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "amazon",
+          "store": "Amazon IN",
+          "url": "",
+          "price": 16999,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "price-12400f",
+      "brand": "Intel",
+      "name": "Core i5-12400F",
+      "category": "cpu",
+      "referencePrice": 9200,
+      "note": "Intel's budget anchor. DDR4 boards are what make it cheap.",
+      "offers": [
+        {
+          "storeId": "mdcomputers",
+          "store": "MDComputers",
+          "url": "",
+          "price": 9290,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "vedant",
+          "store": "Vedant Computers",
+          "url": "",
+          "price": 8999,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "primeabgb",
+          "store": "PrimeABGB",
+          "url": "",
+          "price": 9350,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "elitehubs",
+          "store": "EliteHubs",
+          "url": "",
+          "price": 8899,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "amazon",
+          "store": "Amazon IN",
+          "url": "",
+          "price": 9750,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "price-rx6600",
+      "brand": "Sapphire",
+      "name": "Pulse RX 6600 8GB",
+      "category": "gpu",
+      "referencePrice": 15500,
+      "note": "The 1080p value benchmark. Anything under ₹15K is a fair deal.",
+      "offers": [
+        {
+          "storeId": "mdcomputers",
+          "store": "MDComputers",
+          "url": "",
+          "price": 16490,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "vedant",
+          "store": "Vedant Computers",
+          "url": "",
+          "price": 15250,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "primeabgb",
+          "store": "PrimeABGB",
+          "url": "",
+          "price": 15990,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "elitehubs",
+          "store": "EliteHubs",
+          "url": "",
+          "price": 14399,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "amazon",
+          "store": "Amazon IN",
+          "url": "",
+          "price": 17499,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "price-rtx4060",
+      "brand": "ASUS",
+      "name": "Dual RTX 4060 8GB",
+      "category": "gpu",
+      "referencePrice": 26500,
+      "note": "You are paying for DLSS 3, not raster. Fair price moves fast.",
+      "offers": [
+        {
+          "storeId": "mdcomputers",
+          "store": "MDComputers",
+          "url": "",
+          "price": 27490,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "vedant",
+          "store": "Vedant Computers",
+          "url": "",
+          "price": 25999,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "primeabgb",
+          "store": "PrimeABGB",
+          "url": "",
+          "price": 26990,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "elitehubs",
+          "store": "EliteHubs",
+          "url": "",
+          "price": 26499,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "amazon",
+          "store": "Amazon IN",
+          "url": "",
+          "price": 28990,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "price-rx7600",
+      "brand": "Sapphire",
+      "name": "Pulse RX 7600 8GB",
+      "category": "gpu",
+      "referencePrice": 22000,
+      "note": "Cheaper than a 4060 in India and faster in raster.",
+      "offers": [
+        {
+          "storeId": "mdcomputers",
+          "store": "MDComputers",
+          "url": "",
+          "price": 22490,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "vedant",
+          "store": "Vedant Computers",
+          "url": "",
+          "price": 21500,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "primeabgb",
+          "store": "PrimeABGB",
+          "url": "",
+          "price": 21990,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "elitehubs",
+          "store": "EliteHubs",
+          "url": "",
+          "price": 20899,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "amazon",
+          "store": "Amazon IN",
+          "url": "",
+          "price": 23999,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "price-rtx3060",
+      "brand": "Zotac",
+      "name": "RTX 3060 12GB",
+      "category": "gpu",
+      "referencePrice": 24500,
+      "note": "12GB is the pitch. It is also the most mined card in India.",
+      "offers": [
+        {
+          "storeId": "mdcomputers",
+          "store": "MDComputers",
+          "url": "",
+          "price": 25990,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "vedant",
+          "store": "Vedant Computers",
+          "url": "",
+          "price": 24499,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "primeabgb",
+          "store": "PrimeABGB",
+          "url": "",
+          "price": 25200,
+          "inStock": false,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "elitehubs",
+          "store": "EliteHubs",
+          "url": "",
+          "price": 23999,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "amazon",
+          "store": "Amazon IN",
+          "url": "",
+          "price": 26499,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "price-rtx4060ti",
+      "brand": "MSI",
+      "name": "Ventus RTX 4060 Ti 8GB",
+      "category": "gpu",
+      "referencePrice": 31500,
+      "note": "Amazon sellers treat this like it is 2023. It is not.",
+      "offers": [
+        {
+          "storeId": "mdcomputers",
+          "store": "MDComputers",
+          "url": "",
+          "price": 32990,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "vedant",
+          "store": "Vedant Computers",
+          "url": "",
+          "price": 31499,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "primeabgb",
+          "store": "PrimeABGB",
+          "url": "",
+          "price": 32490,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "elitehubs",
+          "store": "EliteHubs",
+          "url": "",
+          "price": 30999,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "amazon",
+          "store": "Amazon IN",
+          "url": "",
+          "price": 38999,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "price-rtx3050",
+      "brand": "Zotac",
+      "name": "RTX 3050 6GB",
+      "category": "gpu",
+      "referencePrice": 18500,
+      "note": "A 6GB card at 8GB money. This is the scalper-tax poster child.",
+      "offers": [
+        {
+          "storeId": "mdcomputers",
+          "store": "MDComputers",
+          "url": "",
+          "price": 20990,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "vedant",
+          "store": "Vedant Computers",
+          "url": "",
+          "price": 19999,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "primeabgb",
+          "store": "PrimeABGB",
+          "url": "",
+          "price": 21490,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "elitehubs",
+          "store": "EliteHubs",
+          "url": "",
+          "price": 20999,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "amazon",
+          "store": "Amazon IN",
+          "url": "",
+          "price": 22990,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "price-sn770-1tb",
+      "brand": "WD",
+      "name": "Black SN770 1TB Gen4",
+      "category": "ssd",
+      "referencePrice": 5400,
+      "note": "NAND prices swing hard. ₹5,500 is normal, ₹6,500 is not.",
+      "offers": [
+        {
+          "storeId": "mdcomputers",
+          "store": "MDComputers",
+          "url": "",
+          "price": 5490,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "vedant",
+          "store": "Vedant Computers",
+          "url": "",
+          "price": 5299,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "primeabgb",
+          "store": "PrimeABGB",
+          "url": "",
+          "price": 5390,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "elitehubs",
+          "store": "EliteHubs",
+          "url": "",
+          "price": 4999,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "amazon",
+          "store": "Amazon IN",
+          "url": "",
+          "price": 5899,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "price-p3-1tb",
+      "brand": "Crucial",
+      "name": "P3 1TB NVMe Gen3",
+      "category": "ssd",
+      "referencePrice": 4300,
+      "note": "DRAM-less but fine for games. Do not use it as a scratch disk.",
+      "offers": [
+        {
+          "storeId": "mdcomputers",
+          "store": "MDComputers",
+          "url": "",
+          "price": 4390,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "vedant",
+          "store": "Vedant Computers",
+          "url": "",
+          "price": 4199,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "primeabgb",
+          "store": "PrimeABGB",
+          "url": "",
+          "price": 4290,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "elitehubs",
+          "store": "EliteHubs",
+          "url": "",
+          "price": 3899,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "amazon",
+          "store": "Amazon IN",
+          "url": "",
+          "price": 4699,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "price-pk550d",
+      "brand": "Deepcool",
+      "name": "PK550D 550W Bronze",
+      "category": "psu",
+      "referencePrice": 3600,
+      "note": "The cheapest PSU I will recommend without a caveat.",
+      "offers": [
+        {
+          "storeId": "mdcomputers",
+          "store": "MDComputers",
+          "url": "",
+          "price": 3690,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "vedant",
+          "store": "Vedant Computers",
+          "url": "",
+          "price": 3499,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "primeabgb",
+          "store": "PrimeABGB",
+          "url": "",
+          "price": 3590,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "elitehubs",
+          "store": "EliteHubs",
+          "url": "",
+          "price": 3399,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "amazon",
+          "store": "Amazon IN",
+          "url": "",
+          "price": 3999,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "price-mwe650",
+      "brand": "Cooler Master",
+      "name": "MWE 650W Bronze V2",
+      "category": "psu",
+      "referencePrice": 4400,
+      "note": "650W for a 4060 Ti class build. Do not go below Bronze.",
+      "offers": [
+        {
+          "storeId": "mdcomputers",
+          "store": "MDComputers",
+          "url": "",
+          "price": 4590,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "vedant",
+          "store": "Vedant Computers",
+          "url": "",
+          "price": 4299,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "primeabgb",
+          "store": "PrimeABGB",
+          "url": "",
+          "price": 4390,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "elitehubs",
+          "store": "EliteHubs",
+          "url": "",
+          "price": 4249,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "amazon",
+          "store": "Amazon IN",
+          "url": "",
+          "price": 4799,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "price-vengeance-16-ddr4",
+      "brand": "Corsair",
+      "name": "Vengeance LPX 16GB (2×8) 3200",
+      "category": "ram",
+      "referencePrice": 2600,
+      "note": "DDR4 is cheap until it is not. Two sticks, always.",
+      "offers": [
+        {
+          "storeId": "mdcomputers",
+          "store": "MDComputers",
+          "url": "",
+          "price": 2690,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "vedant",
+          "store": "Vedant Computers",
+          "url": "",
+          "price": 2549,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "primeabgb",
+          "store": "PrimeABGB",
+          "url": "",
+          "price": 2590,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "elitehubs",
+          "store": "EliteHubs",
+          "url": "",
+          "price": 2499,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "amazon",
+          "store": "Amazon IN",
+          "url": "",
+          "price": 2899,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "price-flare-16-ddr5",
+      "brand": "G.Skill",
+      "name": "Flare X5 16GB (2×8) 6000 CL30",
+      "category": "ram",
+      "referencePrice": 4700,
+      "note": "EXPO kit. 6000 CL30 or you are leaving AM5 performance on the table.",
+      "offers": [
+        {
+          "storeId": "mdcomputers",
+          "store": "MDComputers",
+          "url": "",
+          "price": 4790,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "vedant",
+          "store": "Vedant Computers",
+          "url": "",
+          "price": 4599,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "primeabgb",
+          "store": "PrimeABGB",
+          "url": "",
+          "price": 4690,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "elitehubs",
+          "store": "EliteHubs",
+          "url": "",
+          "price": 4499,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "amazon",
+          "store": "Amazon IN",
+          "url": "",
+          "price": 5099,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "price-b550m-ds3h",
+      "brand": "Gigabyte",
+      "name": "B550M DS3H",
+      "category": "motherboard",
+      "referencePrice": 6700,
+      "note": "The AM4 board that is never a mistake.",
+      "offers": [
+        {
+          "storeId": "mdcomputers",
+          "store": "MDComputers",
+          "url": "",
+          "price": 6890,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "vedant",
+          "store": "Vedant Computers",
+          "url": "",
+          "price": 6599,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "primeabgb",
+          "store": "PrimeABGB",
+          "url": "",
+          "price": 6750,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "elitehubs",
+          "store": "EliteHubs",
+          "url": "",
+          "price": 6199,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        },
+        {
+          "storeId": "amazon",
+          "store": "Amazon IN",
+          "url": "",
+          "price": 7299,
+          "inStock": true,
+          "lastVerified": "2026-11-28T00:00:00+05:30",
+          "lastAttempted": "2026-11-28T00:00:00+05:30",
+          "status": "manual"
+        }
+      ]
+    }
+  ],
+  "note": "Prices are manual street snapshots. Paste a direct product URL into any offer and set status to \"live\" in the Local Control Panel to let scripts/update-prices.mjs check it automatically. Offers with no URL or status \"manual\" are never touched by the scraper."
+}
