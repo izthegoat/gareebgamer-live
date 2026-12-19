@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2026-12-05",
+  "brand": {
+    "name": "gareebgamer",
+    "suffix": ".com",
+    "tagline": "Budget PC builds and street prices for India."
+  },
+  "nav": {
+    "items": [
+      {
+        "id": "builds",
+        "label": "Builds"
+      },
+      {
+        "id": "builder",
+        "label": "PC Builder"
+      },
+      {
+        "id": "deals",
+        "label": "Prices"
+      },
+      {
+        "id": "used-gpus",
+        "label": "Used GPUs"
+      },
+      {
+        "id": "notes",
+        "label": "Notes"
+      },
+      {
+        "id": "debloat",
+        "label": "Debloat"
+      }
+    ],
+    "builderCta": "PC Builder",
+    "sectionsLabel": "Sections",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "skipToContent": "Skip to content"
+  },
+  "hero": {
+    "kicker": "India · budget PCs · no sponsors",
+    "title": "Budget PC builds & street prices. India.",
+    "accent": "India.",
+    "subtitle": "No RGB tax. No sponsored filler. Just parts that make sense.",
+    "primaryCta": "See the builds",
+    "secondaryCta": "Open PC Builder",
+    "pills": [
+      {
+        "href": "#builds",
+        "label": "₹25K–₹85K builds"
+      },
+      {
+        "href": "#builder",
+        "label": "PC Builder"
+      },
+      {
+        "href": "#deals",
+        "label": "Checkout prices"
+      },
+      {
+        "href": "#used-gpus",
+        "label": "Used GPU prices"
+      },
+      {
+        "href": "#notes",
+        "label": "Notes & News"
+      }
+    ],
+    "stats": [
+      {
+        "value": "4",
+        "label": "builds"
+      },
+      {
+        "value": "5",
+        "label": "stores"
+      },
+      {
+        "value": "7",
+        "label": "builder checks"
+      },
+      {
+        "value": "0",
+        "label": "servers"
+      }
+    ]
+  },
+  "sections": {
+    "builds": {
+      "kicker": "Builds",
+      "title": "Four builds. Real prices.",
+      "description": "Street prices from Indian stores, not launch-day MRP. Every part is listed, including the PSU people pretend is free."
+    },
+    "builder": {
+      "kicker": "Compatibility check",
+      "title": "PC Builder",
+      "description": "Pick parts. Automatically checks CPU socket, RAM type, and PSU wattage."
+    },
+    "deals": {
+      "kicker": "Prices",
+      "title": "Checkout price, not sticker price.",
+      "description": "Five Indian stores. Gateway fee and shipping included. Anything above street price gets tagged."
+    },
+    "usedGpus": {
+      "kicker": "Used GPUs",
+      "title": "What a used GPU should cost.",
+      "description": "Safe range, walk-away number, mining risk. Based on sold listings, not asking prices."
+    },
+    "notes": {
+      "kicker": "Notes & News",
+      "title": "Notes, guides, market calls.",
+      "description": "Short posts: street-price checks, build notes, prebuilt warnings. No newsletter."
+    },
+    "debloat": {
+      "kicker": "Debloat",
+      "title": "Remove the Windows junk. Keep the frames.",
+      "description": "Pick what you want gone, copy one line, run it as Administrator. Built from the official Win11Debloat flags. This site runs nothing on your PC."
+    }
+  },
+  "builds": {
+    "tabListLabel": "Build tiers",
+    "updated": "Updated {date}",
+    "slot": "Slot",
+    "part": "Part",
+    "streetPrice": "Street price",
+    "included": "included",
+    "total": "Total",
+    "fpsHeading": "1080p estimates",
+    "takeHeading": "Gareeb's take",
+    "buyIf": "Buy if",
+    "skipIf": "Skip if",
+    "upgradePath": "Upgrade path",
+    "copySummary": "Copy build summary",
+    "copied": "Copied",
+    "openBuilder": "Open in PC Builder"
+  },
+  "splitter": {
+    "kicker": "Interactive",
+    "title": "Budget splitter",
+    "description": "Move the slider. The splitter assigns rupees per part and warns when the PSU share is too low.",
+    "budgetLabel": "Budget",
+    "budgetAria": "Budget amount in rupees",
+    "sliderAria": "Budget slider",
+    "usedLabel": "Allow used GPU",
+    "usedDescription": "Enables used prices. Often the difference between 4GB and 8GB.",
+    "pathApu": "APU path · no GPU",
+    "pathUsed": "Used GPU allowed",
+    "pathNew": "New GPU path",
+    "apuChip": "iGPU",
+    "gpuShare": "GPU {pct}%",
+    "catalogueTotal": "Parts total",
+    "spare": "Spare",
+    "overBudgetLabel": "Over budget",
+    "usedTag": "used",
+    "noMatch": "No catalogue match",
+    "igpuHandles": "iGPU covers this",
+    "noWarnings": "No warnings. PSU headroom and part ratios look sane.",
+    "footnote": "GPU 38%, CPU 20%, PSU never under ₹2,800. Estimated draw {watts}W.",
+    "warningLabels": {
+      "danger": "Problem",
+      "warn": "Check",
+      "info": "Note"
+    },
+    "warnings": {
+      "apuRoute": "Under ₹32,000 a new GPU takes the whole budget. This split uses an APU instead. Add a used GPU later.",
+      "psuSmall": "The {psu} is undersized for about {watts}W. Move to at least {need}W.",
+      "psuGpuMin": "{gpu} wants {recommended}W minimum. Do not run it on {psuWatts}W.",
+      "stretched": "Cheapest safe pick is over its slice: {detail}. Move money from the GPU or raise the budget.",
+      "gpuShareLow": "Only {pct}% of the budget goes to the GPU. That is backwards for a gaming build.",
+      "overBudget": "Suggested parts total {spent}, over the {budget} budget.",
+      "catalogueSpare": "The catalogue tops out at {spent}. The other {spare} is real money — keep it.",
+      "caseClearance": "{case} leaves {clearance}mm for the GPU. Check the exact card length."
+    }
+  },
+  "builder": {
+    "loadBuild": "Load {tier}",
+    "partsHeading": "Parts",
+    "selectedCount": "{count}/7 selected",
+    "usedGpu": "Used GPU pricing",
+    "usedTag": "used",
+    "slots": {
+      "cpu": {
+        "label": "CPU",
+        "hint": "Pick the socket first."
+      },
+      "motherboard": {
+        "label": "Motherboard",
+        "hint": "Must match CPU socket and RAM generation."
+      },
+      "gpu": {
+        "label": "GPU",
+        "hint": "New prices, or switch the used toggle."
+      },
+      "ram": {
+        "label": "RAM",
+        "hint": "DDR4 and DDR5 do not mix."
+      },
+      "ssd": {
+        "label": "SSD",
+        "hint": "1TB is the sensible floor."
+      },
+      "psu": {
+        "label": "PSU",
+        "hint": "80+ Bronze minimum."
+      },
+      "case": {
+        "label": "Cabinet",
+        "hint": "Check GPU length first."
+      }
+    },
+    "statusPillOk": "All parts compatible",
+    "statusPillWarning": "All parts compatible — with warnings",
+    "statusPillError": "Mismatch found — see warnings",
+    "statusPillEmpty": "Pick parts to start",
+    "statusPillHint": "Socket, RAM type, PSU wattage, GPU clearance.",
+    "statusEmpty": "Pick a CPU and a motherboard to start.",
+    "statusPartial": "No conflicts so far.",
+    "statusOk": "No conflicts. Nothing is on fire. Check wattage and buy.",
+    "statusWarnings": "Compatible, with warnings.",
+    "statusErrors": "This build will not work as listed.",
+    "drawLabel": "Draw",
+    "psuTarget": "PSU target",
+    "coreSlotsNote": "7 core slots. Cooler, fans and peripherals are not counted.",
+    "copyTable": "Copy Reddit/Discord table",
+    "copied": "Copied",
+    "share": "Share build link",
+    "shareCopied": "Link copied",
+    "shareNote": "The link is part IDs in the URL. No account, no server.",
+    "reset": "Reset",
+    "priceCheck": "Check these prices"
+  },
+  "deals": {
+    "updated": "{stores} stores · updated {date}",
+    "searchPlaceholder": "Search RX 6600, 5600, SN770",
+    "searchAria": "Search parts",
+    "clearSearch": "Clear search",
+    "allParts": "All parts",
+    "categories": {
+      "cpu": "CPU",
+      "gpu": "GPU",
+      "ssd": "SSD",
+      "psu": "PSU",
+      "ram": "RAM",
+      "motherboard": "Mainboard"
+    },
+    "realCheckout": "Real checkout price",
+    "realCheckoutDescription": "Adds each store's gateway fee and shipping.",
+    "fair": "Fair",
+    "average": "Avg",
+    "scalper": "Scalper",
+    "ratingLabels": {
+      "fair": "Fair deal",
+      "average": "Market avg",
+      "scalper": "Scalper tax"
+    },
+    "rule": "Fair at or below {fair} vs reference. Scalper at or above {scalper}.",
+    "bestAt": "Best: {store} · {mode}",
+    "checkoutMode": "checkout",
+    "stickerMode": "sticker",
+    "compareStores": "Compare {count} stores",
+    "hide": "Hide",
+    "outOfStockEverywhere": "Out of stock everywhere",
+    "outOfStock": "Out of stock",
+    "open": "Open",
+    "empty": "Nothing matches “{query}”. Try RX 6600 or clear the filters.",
+    "table": {
+      "store": "Store",
+      "sticker": "Sticker",
+      "gateway": "Gateway",
+      "shipping": "Shipping",
+      "checkout": "Checkout",
+      "vsRef": "vs ref"
+    },
+    "freeShipping": "free",
+    "ratingDescriptions": {
+      "fair": "At or below street price.",
+      "average": "Close to street price. Fine if you need it today.",
+      "scalper": "Above street price. Wait or buy elsewhere."
+    },
+    "disclaimer": "Shipping and gateway fees are estimates and move during sales. Confirm on the payment page. Links go to the store's own search.",
+    "lastChecked": "Prices checked {date}",
+    "manualLabel": "manual",
+    "staleLabel": "stale",
+    "liveLabel": "live"
+  },
+  "debloat": {
+    "liveBadge": "GitHub metadata",
+    "selectedCount": "{count} selected",
+    "coreGroup": "The six that matter",
+    "extrasGroup": "Extras",
+    "toggles": {
+      "telemetry": {
+        "label": "Disable telemetry",
+        "description": "Stops diagnostic data, activity history and ad tracking."
+      },
+      "bloatware": {
+        "label": "Remove bloatware",
+        "description": "Removes the default Microsoft app selection.",
+        "warning": "Apps can be reinstalled from the Store."
+      },
+      "bing": {
+        "label": "Disable Bing search",
+        "description": "Stops search keystrokes going to Bing and Copilot."
+      },
+      "classic-menu": {
+        "label": "Classic right-click",
+        "description": "Restores the Windows 10 context menu."
+      },
+      "game-mode": {
+        "label": "Game Mode",
+        "description": "Sets the registry value. Windows 11 has it on by default; OEM images turn it off."
+      },
+      "ultimate-perf": {
+        "label": "Ultimate Performance",
+        "description": "Unhides and activates the power plan.",
+        "warning": "Extra power draw. Pointless on battery."
+      },
+      "gamebar": {
+        "label": "Disable Game Bar recording",
+        "description": "Turns off the overlay and background recording."
+      },
+      "suggestions": {
+        "label": "Kill suggestions and ads",
+        "description": "Removes tips, suggested apps and the rest."
+      },
+      "dark-mode": {
+        "label": "Force dark mode",
+        "description": "Sets system and apps to dark."
+      }
+    },
+    "commandHeading": "PowerShell one-liner",
+    "runAsAdmin": "Run as Administrator",
+    "copyCommand": "Copy command",
+    "copied": "Copied",
+    "copyWinutil": "Copy WinUtil command",
+    "next": "Back to top",
+    "safetyTitle": "Read before pasting",
+    "safety": [
+      "Create a restore point first. The command includes -CreateRestorePoint, but check System Restore still works on your install.",
+      "Open PowerShell as Administrator. Paste, press Enter, read the output. Do not run scripts from a DM.",
+      "Everything Win11Debloat changes can be reverted. Most removed Store apps reinstall from the Microsoft Store."
+    ],
+    "whichTitle": "Which one",
+    "whichBody": "Win11Debloat runs exactly the flags you pass. WinUtil is a GUI with an install tab. Run Win11Debloat first; use WinUtil for driver installs.",
+    "cacheNote": "Stars and release tags are cached for {hours} hours.",
+    "stats": {
+      "stars": "Stars",
+      "release": "Release",
+      "updated": "Updated",
+      "open": "Open on GitHub",
+      "live": "Live",
+      "cached": "Cached",
+      "snapshot": "Snapshot",
+      "offlineNotice": "GitHub was not reachable. Values are from the last build."
+    },
+    "checklistTitle": "Potato-PC checklist",
+    "checklistCount": "{count} checks before spending money",
+    "potato": [
+      {
+        "title": "Confirm dual channel and XMP/EXPO",
+        "detail": "Two sticks in A2/B2, then enable XMP (Intel) or EXPO (AMD) in BIOS. A 3200 kit running at 2133 is performance you already paid for."
+      },
+      {
+        "title": "Clean it and repaste",
+        "detail": "Dust in the fins costs 5–10°C. Repasting a three-year-old desktop or laptop usually buys back 200–400MHz of sustained boost."
+      },
+      {
+        "title": "Textures before everything else",
+        "detail": "On 4–6GB cards, textures are what stutter. Drop textures one notch, keep shadows and effects low, and use FSR/TSR."
+      },
+      {
+        "title": "Kill the background load",
+        "detail": "Discord hardware acceleration, 30 Chrome tabs, RGB software and OneDrive sync can cost 15–20% in 1% lows. Close them before benchmarking."
+      },
+      {
+        "title": "Keep 15% of the OS drive free",
+        "detail": "A full NVMe drive writes slower and Windows Update starts thrashing. Move old games to a second drive."
+      },
+      {
+        "title": "Reinstall the GPU driver cleanly",
+        "detail": "Run DDU in safe mode before blaming the hardware. A large share of \"dead GPU\" listings are a broken driver install."
+      },
+      {
+        "title": "Drop resolution before dropping the GPU",
+        "detail": "900p with FSR looks better than 1080p at 30 fps with stutter. The monitor scales; the wallet does not."
+      }
+    ],
+    "engineHeading": "Unreal Engine Engine.ini",
+    "copyEngine": "Copy Engine.ini",
+    "engineHelp": "Path: %LOCALAPPDATA%\\<GameName>\\Saved\\Config\\Windows\\Engine.ini — create the file if missing, paste the block, save, then set it read-only or the game resets it."
+  },
+  "usedGpus": {
+    "updated": "Updated {date}",
+    "fairBand": "Fair price band",
+    "walkAway": "Walk away above",
+    "miningRisk": "{risk} mining risk",
+    "risk": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High"
+    },
+    "vram": "VRAM",
+    "target": "1080p target",
+    "redFlags": "{count} red flags",
+    "checklistKicker": "Before you pay",
+    "checklistProgress": "{done}/{total}",
+    "checklistReset": "Reset checklist",
+    "checklistSaved": "Saved in this browser only.",
+    "progressAria": "Inspection progress"
+  },
+  "videos": {
+    "title": "Videos",
+    "count": "{count} videos",
+    "short": "Short",
+    "long": "Long"
+  },
+  "notes": {
+    "all": "All",
+    "read": "Read",
+    "minRead": "{minutes} min read",
+    "featured": "Featured",
+    "empty": "Nothing here yet.",
+    "close": "Close note",
+    "share": "Copy link",
+    "copied": "Link copied",
+    "back": "Back to notes",
+    "readerLabel": "Note",
+    "filtersLabel": "Filter notes"
+  },
+  "footer": {
+    "description": "Budget PC builds and street prices for India. No sponsors, no review units, no accounts. The whole site runs in your browser.",
+    "sectionsHeading": "Sections",
+    "top": "Top",
+    "sourcesHeading": "Sources",
+    "sources": [
+      "Prices are hand-checked and stored in public/data. No affiliate feeds, no sponsored slots.",
+      "Debloat commands come from the official Win11Debloat flags. This site runs nothing on your PC.",
+      "FPS numbers are estimates for an Indian room, not an air-conditioned test bench."
+    ],
+    "copyright": "© {year} gareebgamer.com. Static site.",
+    "updated": "Prices updated {date}"
+  }
+}

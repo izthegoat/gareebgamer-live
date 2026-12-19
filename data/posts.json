@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2026-12-04",
+  "note": "Posts live here. Edit them in the Local Control Panel or by hand. Markdown is rendered locally by src/lib/markdown.ts.",
+  "posts": [
+    {
+      "id": "post-gpu-price-gap",
+      "slug": "gpu-price-gap-india",
+      "title": "GPU prices: the ₹3,000 gap nobody mentions",
+      "date": "2026-12-02",
+      "category": "Market Watch",
+      "summary": "The same RX 6600 is ₹14,399 at one store and ₹17,499 at another. After fees, the gap narrows. Here are the actual numbers.",
+      "content": "## The sticker is not the price\n\nI checked the same **RX 6600 8GB** across five Indian stores this week. Sticker prices ranged from ₹14,399 to ₹17,499. That is a ₹3,100 gap for an identical card with an identical warranty.\n\nAfter checkout fees and shipping, the gap was still about ₹2,800:\n\n- **EliteHubs:** ₹14,399 sticker, ₹14,687 after 2% gateway. Free shipping.\n- **Vedant:** ₹15,250 sticker, ₹15,675 after 1.8% gateway and ₹150 shipping.\n- **Amazon:** ₹17,499 with no added fee, which is exactly the problem.\n\n## What moves the price\n\nThree things, in order of impact:\n\n1. **Payment method.** A 2.5% gateway fee on a ₹20,000 GPU is ₹500. Some stores pass it on, some absorb it.\n2. **Shipping thresholds.** A ₹99 shipping charge on a ₹4,000 SSD is 2.5% of the part.\n3. **Stock age.** A card that has sat in a warehouse for six months gets discounted. A card that just arrived does not.\n\n## What to do\n\nCheck the checkout total, not the listing. If the cheapest store is out of stock, the second cheapest is your real price — not the one in the search result.\n\nThe [Street Prices](#deals) page does this maths for you, including the fee and shipping estimate per store.\n\n## What I would pay\n\n₹14,500 or less for a new RX 6600. Above ₹16,000, buy used for ₹10,500–₹12,500 and keep the difference. The card is the same; the warranty is the only thing you lose.",
+      "published": true,
+      "featured": true
+    },
+    {
+      "id": "post-prebuilt-psu",
+      "slug": "prebuilt-psu-450w-lie",
+      "title": "That 450W prebuilt PSU is not 450W",
+      "date": "2026-11-26",
+      "category": "Guide",
+      "summary": "Prebuilt listings advertise wattage. The label tells you something else. Here is how to read it in 30 seconds.",
+      "content": "## The number on the box\n\nA prebuilt says **450W**. The label on the PSU says `+12V 16A`. That is 192W on the rail that actually feeds your CPU and GPU.\n\nThe rest of the \"450W\" is split across 3.3V and 5V rails that modern PCs barely use. This is how a ₹1,200 PSU gets marketed as 450W.\n\n## Read these four things\n\n1. **The 12V rail.** Multiply volts by amps. `12V × 30A = 360W`. That number should be close to the advertised wattage. If it is not, the label is fiction.\n2. **The 80+ badge.** No badge means no independent efficiency test. Bronze is the floor for a gaming build.\n3. **The PCIe connectors.** A 6-pin is rated for 75W, an 8-pin for 150W. A card that needs two 8-pins will not run safely on one cable with a splitter.\n4. **The warranty.** Five years or more usually means the brand expects it to survive. One year means it does not.\n\n## What a safe cheap PSU looks like\n\nA 550W 80+ Bronze unit from a known brand costs about ₹3,500 in India. It will run an RX 6600 build with headroom and not take the motherboard with it.\n\nIf a prebuilt saves ₹2,000 by shipping a no-name PSU, that is not a saving. It is a bet against your other components.\n\nUse the [PC Builder](#builder) to see the estimated draw for your parts before you buy.",
+      "published": true,
+      "featured": false
+    },
+    {
+      "id": "post-8gb-not-futureproof",
+      "slug": "8gb-not-future-proof",
+      "title": "8GB is not future-proof. It is 2026.",
+      "date": "2026-11-19",
+      "category": "Rant",
+      "summary": "Every listing calls 8GB VRAM future-proof. It is the current minimum, and some games already exceed it at 1080p High.",
+      "content": "## The word is doing a lot of work\n\n\"8GB future-proof\" appears in half the used GPU listings in India. It is not future-proof. It is the current floor.\n\nAt 1080p High, several 2024–2026 titles already allocate more than 8GB with ray tracing on. Without ray tracing, 8GB is fine. With it, you are turning settings down on a card sold as a forward-looking purchase.\n\n## What actually ages well\n\n- **VRAM amount** matters more than VRAM speed at this tier.\n- **The 12V rail** in your PSU matters more than the GPU box.\n- **A socket with one more CPU generation** matters more than either.\n\n## The honest recommendation\n\nIf you are buying new today at 1080p, 8GB is acceptable. If you are paying a premium for \"future-proof\", you are paying for a word, not a specification. A used 12GB RX 6700 XT at ₹19,000 is a better answer to the same question.\n\nCheck the [used GPU bands](#used-gpus) before you pay a new price for a used card.",
+      "published": true,
+      "featured": false
+    }
+  ]
+}
