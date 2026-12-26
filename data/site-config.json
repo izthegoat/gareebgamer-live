@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2026-12-05",
+  "brand": {
+    "name": "gareebgamer",
+    "domain": "gareebgamer.com",
+    "tagline": "Budget PC builds and street prices for India.",
+    "heroPunchline": "Budget PC builds & street prices. India.",
+    "heroSub": "No RGB tax. No sponsored filler. Just parts that make sense.",
+    "description": "Indian budget PC builds from ₹25K to ₹85K, real store prices with checkout fees, a browser-side compatibility checker, used GPU price bands and a safe Windows debloat generator. No backend, no accounts."
+  },
+  "socials": {
+    "youtube": {
+      "label": "YouTube",
+      "url": "https://www.youtube.com"
+    },
+    "instagram": {
+      "label": "Instagram",
+      "url": "https://www.instagram.com"
+    },
+    "discord": {
+      "label": "Discord",
+      "url": "https://discord.com"
+    },
+    "x": {
+      "label": "X",
+      "url": "https://x.com"
+    },
+    "reddit": {
+      "label": "Reddit",
+      "url": "https://www.reddit.com"
+    }
+  },
+  "contact": {
+    "email": "",
+    "responseTime": ""
+  },
+  "meta": {
+    "ogImage": "/assets/og-cover.png",
+    "keywords": [
+      "budget gaming pc india",
+      "gareeb gamer",
+      "pc build under 50000",
+      "gpu price india",
+      "used gpu price india",
+      "windows debloat gaming",
+      "pc part picker india"
+    ]
+  },
+  "integrations": {
+    "win11DebloatRepo": "Raphire/Win11Debloat",
+    "winutilRepo": "ChrisTitusTech/winutil",
+    "githubCacheHours": 6
+  }
+}
