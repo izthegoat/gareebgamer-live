@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2026-11-28",
+  "currency": "INR",
+  "priceNote": "Street prices are hand-checked snapshots from Indian retailers. Confirm on the store page before paying.",
+  "builds": [
+    {
+      "id": "build-25k",
+      "tier": "₹25K",
+      "label": "₹25K APU / Used",
+      "tagline": "No GPU. A 5600G with Vega 7 and 16GB of dual-channel RAM.",
+      "target": "1080p esports and older AAA at low-medium",
+      "total": 24600,
+      "headroomNote": "₹400 under budget. Put it toward a used 22-inch 75Hz monitor.",
+      "parts": [
+        {
+          "slot": "CPU",
+          "name": "AMD Ryzen 5 5600G (6C/12T, Vega 7 iGPU)",
+          "price": 8500,
+          "partId": "cpu-5600g",
+          "note": "The iGPU is the GPU. Six cores keep it usable."
+        },
+        {
+          "slot": "Motherboard",
+          "name": "MSI A520M-A Pro",
+          "price": 4200,
+          "partId": "mobo-a520m",
+          "note": "Cheapest AM4 board. No PCIe 4.0, and you will not miss it."
+        },
+        {
+          "slot": "GPU",
+          "name": "Radeon Vega 7 (integrated)",
+          "price": 0,
+          "note": "Allocate 2GB of system RAM to it in BIOS."
+        },
+        {
+          "slot": "RAM",
+          "name": "16GB (2×8GB) DDR4 3200 CL16",
+          "price": 2600,
+          "partId": "ram-ddr4-16-3200",
+          "note": "Dual channel is required on an APU. One stick halves bandwidth."
+        },
+        {
+          "slot": "SSD",
+          "name": "Crucial P3 1TB NVMe Gen3",
+          "price": 4300,
+          "partId": "ssd-1tb-gen3",
+          "note": "1TB. A 512GB drive fills up after two games."
+        },
+        {
+          "slot": "PSU",
+          "name": "Cooler Master MWE 450 Bronze V2",
+          "price": 2900,
+          "partId": "psu-450-bronze",
+          "note": "80+ Bronze and a 5-year warranty. Skip ₹899 no-name units."
+        },
+        {
+          "slot": "Cabinet",
+          "name": "Ant Esports SX7 (mATX)",
+          "price": 2100,
+          "partId": "case-sx7",
+          "note": "Mesh front. Airflow matters more than glass at this price."
+        },
+        {
+          "slot": "Cooler",
+          "name": "AMD Wraith Stealth (boxed)",
+          "price": 0,
+          "note": "Included with the CPU. Quiet enough."
+        }
+      ],
+      "fps": [
+        { "game": "Valorant", "fps": 120, "settings": "1080p Low" },
+        { "game": "CS2", "fps": 85, "settings": "1080p Low" },
+        { "game": "GTA V", "fps": 58, "settings": "1080p Normal" },
+        { "game": "Cyberpunk 2077", "fps": 26, "settings": "1080p Low + FSR 1.0 Quality" }
+      ],
+      "gareebTake": "A ₹25K PC is possible if you accept integrated graphics. The 5600G runs Valorant, CS2, GTA V and Minecraft at playable frame rates. It will not run Cyberpunk at 60 fps. Buy it for esports and older games, then add a used GPU.",
+      "bestFor": [
+        "A first PC for a hostel or PG room",
+        "Valorant, CS2, GTA V, Minecraft",
+        "Anyone planning a used GPU later"
+      ],
+      "skipIf": [
+        "You want Cyberpunk at 60 fps now",
+        "You already own a 1440p monitor"
+      ],
+      "upgradePath": "A used RX 6600 (around ₹10,500) plus a 550W PSU. The 5600G has the CPU headroom for it.",
+      "image": "/assets/build-25k.svg"
+    },
+    {
+      "id": "build-45k",
+      "tier": "₹45K",
+      "label": "₹45K 1080p",
+      "tagline": "RX 6600 and a 5600. 1080p High at 60 fps in current games.",
+      "target": "1080p High, 60 fps and up",
+      "total": 43400,
+      "headroomNote": "₹1,600 spare. A second 120mm fan and a used 24-inch monitor.",
+      "parts": [
+        {
+          "slot": "CPU",
+          "name": "AMD Ryzen 5 5600 (6C/12T)",
+          "price": 8300,
+          "partId": "cpu-5600",
+          "note": "₹200 more than the 5600G and faster in games."
+        },
+        {
+          "slot": "Motherboard",
+          "name": "Gigabyte B550M DS3H",
+          "price": 6700,
+          "partId": "mobo-b550m",
+          "note": "PCIe 4.0, two M.2 slots, BIOS flashback."
+        },
+        {
+          "slot": "GPU",
+          "name": "Sapphire Pulse RX 6600 8GB",
+          "price": 15500,
+          "partId": "gpu-rx6600",
+          "note": "Used units sell for ₹10,500–₹12,500. Check the mining history."
+        },
+        {
+          "slot": "RAM",
+          "name": "16GB (2×8GB) DDR4 3200 CL16",
+          "price": 2600,
+          "partId": "ram-ddr4-16-3200",
+          "note": "16GB is still the floor. 8GB stutters in current games."
+        },
+        {
+          "slot": "SSD",
+          "name": "Crucial P3 1TB NVMe Gen3",
+          "price": 4300,
+          "partId": "ssd-1tb-gen3",
+          "note": "Gen3 is enough here. Put the difference into games."
+        },
+        {
+          "slot": "PSU",
+          "name": "Deepcool PK550D 550W Bronze",
+          "price": 3600,
+          "partId": "psu-550-bronze",
+          "note": "550W is the right size for this build."
+        },
+        {
+          "slot": "Cabinet",
+          "name": "Ant Esports ICE-311MT",
+          "price": 2400,
+          "partId": "case-ice311",
+          "note": "Three fans included. Fits the RX 6600."
+        },
+        {
+          "slot": "Cooler",
+          "name": "AMD Wraith Stealth (boxed)",
+          "price": 0,
+          "note": "Only upgrade if the room crosses 38°C."
+        }
+      ],
+      "fps": [
+        { "game": "Valorant", "fps": 240, "settings": "1080p High" },
+        { "game": "CS2", "fps": 200, "settings": "1080p High" },
+        { "game": "GTA V", "fps": 95, "settings": "1080p Very High" },
+        { "game": "Cyberpunk 2077", "fps": 48, "settings": "1080p High + FSR Quality" }
+      ],
+      "gareebTake": "This is the build I would buy. The parts list is boring and the frame rate is not. The only real decision is RX 6600 new versus a used RTX 3060 12GB: pick the 3060 only if you need CUDA or 12GB for texture mods.",
+      "bestFor": [
+        "1080p at 60–144Hz",
+        "Recording with OBS",
+        "A build that stays relevant for four to five years"
+      ],
+      "skipIf": [
+        "You play at 1440p",
+        "You need ray tracing at this budget"
+      ],
+      "upgradePath": "A used RX 6700 XT and a 650W Gold PSU later. AM4 also accepts a 5700X3D.",
+      "image": "/assets/build-45k.svg"
+    },
+    {
+      "id": "build-65k",
+      "tier": "₹65K",
+      "label": "₹65K Sweet Spot",
+      "tagline": "AM5, DDR5 and an RX 7600. A new build without obvious compromises.",
+      "target": "1080p Ultra / 1440p Medium",
+      "total": 65300,
+      "headroomNote": "₹300 over. A ₹2,400 case brings it back to ₹64.5K.",
+      "parts": [
+        {
+          "slot": "CPU",
+          "name": "AMD Ryzen 5 7600 (6C/12T, AM5)",
+          "price": 15800,
+          "partId": "cpu-7600",
+          "note": "65W, runs cool, has an iGPU for troubleshooting."
+        },
+        {
+          "slot": "Motherboard",
+          "name": "MSI PRO B650M-P",
+          "price": 9800,
+          "partId": "mobo-b650m",
+          "note": "AM5 accepts a newer CPU in 2028. That is the value."
+        },
+        {
+          "slot": "GPU",
+          "name": "Sapphire Pulse RX 7600 8GB",
+          "price": 22000,
+          "partId": "gpu-rx7600",
+          "note": "Faster than an RTX 4060 in raster, cheaper in India."
+        },
+        {
+          "slot": "RAM",
+          "name": "16GB (2×8GB) DDR5 6000 CL30",
+          "price": 4700,
+          "partId": "ram-ddr5-16-6000",
+          "note": "6000 CL30 is the AM5 sweet spot. Do not pay for 7200."
+        },
+        {
+          "slot": "SSD",
+          "name": "WD Black SN770 1TB Gen4",
+          "price": 5400,
+          "partId": "ssd-1tb-gen4",
+          "note": "Fast, cool, no DRAM. Fine for games."
+        },
+        {
+          "slot": "PSU",
+          "name": "Cooler Master MWE 650 Bronze V2",
+          "price": 4400,
+          "partId": "psu-650-bronze",
+          "note": "650W leaves room for a 200W GPU later."
+        },
+        {
+          "slot": "Cabinet",
+          "name": "Deepcool CH370 (mATX)",
+          "price": 3200,
+          "partId": "case-ch370",
+          "note": "Mesh front, fits 320mm GPUs."
+        },
+        {
+          "slot": "Cooler",
+          "name": "AMD Wraith Stealth (boxed)",
+          "price": 0,
+          "note": "The 7600 is a 65W part. The boxed cooler is fine."
+        }
+      ],
+      "fps": [
+        { "game": "Valorant", "fps": 300, "settings": "1080p High" },
+        { "game": "CS2", "fps": 260, "settings": "1080p High" },
+        { "game": "GTA V", "fps": 120, "settings": "1080p Very High" },
+        { "game": "Cyberpunk 2077", "fps": 62, "settings": "1080p High + FSR Quality" }
+      ],
+      "gareebTake": "₹65K is where people start paying for the phrase future-proof. The only future-proofing that matters here is AM5 and DDR5; the GPU gets replaced first anyway. Spend on the platform, not the case. With ₹5K extra, buy a used RX 6700 XT, not 32GB of RAM.",
+      "bestFor": [
+        "1080p Ultra at 100+ fps in esports",
+        "1440p Medium in story games",
+        "A PC you keep for five years"
+      ],
+      "skipIf": [
+        "You can wait three months for GPU prices",
+        "You only play Valorant — the ₹45K build is enough"
+      ],
+      "upgradePath": "GPU first (used 6700 XT or 7700 XT), then a 32GB kit. AM5 CPUs will be available used for years.",
+      "image": "/assets/build-65k.svg"
+    },
+    {
+      "id": "build-85k",
+      "tier": "₹85K",
+      "label": "₹85K High-FPS",
+      "tagline": "RTX 4060 Ti, a tower cooler and a Gold PSU. 1080p high refresh and 1440p.",
+      "target": "1080p high refresh / 1440p 60+",
+      "total": 83600,
+      "headroomNote": "₹1,400 under. Add a 1TB hard drive for older games.",
+      "parts": [
+        {
+          "slot": "CPU",
+          "name": "AMD Ryzen 5 7600 (6C/12T, AM5)",
+          "price": 15800,
+          "partId": "cpu-7600",
+          "note": "Same CPU as the ₹65K build. The extra money goes to the GPU."
+        },
+        {
+          "slot": "Motherboard",
+          "name": "Gigabyte B650M DS3H",
+          "price": 12500,
+          "partId": "mobo-b650m-ds3h",
+          "note": "Better VRM and a second M.2. Worth ₹2,700 over the MSI PRO."
+        },
+        {
+          "slot": "GPU",
+          "name": "RTX 4060 Ti 8GB",
+          "price": 31500,
+          "partId": "gpu-rtx4060ti",
+          "note": "DLSS 3 is the reason to pay the Nvidia price here."
+        },
+        {
+          "slot": "RAM",
+          "name": "16GB (2×8GB) DDR5 6000 CL30",
+          "price": 4700,
+          "partId": "ram-ddr5-16-6000",
+          "note": "Still 16GB. The games you play do not need 32GB."
+        },
+        {
+          "slot": "SSD",
+          "name": "WD Black SN770 1TB Gen4",
+          "price": 5400,
+          "partId": "ssd-1tb-gen4",
+          "note": "DirectStorage games exist now. Gen4 is a real requirement."
+        },
+        {
+          "slot": "PSU",
+          "name": "Deepcool PN650D 650W 80+ Gold",
+          "price": 5600,
+          "partId": "psu-650-gold",
+          "note": "Gold efficiency pays back on Indian electricity bills."
+        },
+        {
+          "slot": "Cabinet",
+          "name": "Cooler Master Q300L V2",
+          "price": 4300,
+          "partId": "case-q300l",
+          "note": "Small, cheap, mesh. Dust is the only real flaw."
+        },
+        {
+          "slot": "Cooler",
+          "name": "Deepcool AK400",
+          "price": 2600,
+          "note": "Keeps the 7600 at 5.1GHz in an Indian summer."
+        }
+      ],
+      "fps": [
+        { "game": "Valorant", "fps": 360, "settings": "1080p High" },
+        { "game": "CS2", "fps": 300, "settings": "1080p High" },
+        { "game": "GTA V", "fps": 135, "settings": "1080p Very High" },
+        { "game": "Cyberpunk 2077", "fps": 78, "settings": "1080p High + DLSS Quality" }
+      ],
+      "gareebTake": "At ₹85K you are paying ₹7,000 for DLSS and better drivers, not raw frames. Without ray tracing or streaming, a used RX 6700 XT at ₹19K covers most of this. Buy it if you want a high-refresh 1080p build and no tinkering. Do not buy it for 4K.",
+      "bestFor": [
+        "1080p 240Hz competitive play",
+        "1440p 60–100Hz story games",
+        "Streaming with NVENC on one PC"
+      ],
+      "skipIf": [
+        "You are on a 60Hz monitor",
+        "You only play CS2 or Valorant — the ₹45K build is enough"
+      ],
+      "upgradePath": "A used RTX 4070 Super in 2027 and a 750W PSU. The AM5 CPU stays.",
+      "image": "/assets/build-85k.svg"
+    }
+  ]
+}
